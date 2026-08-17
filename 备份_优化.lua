@@ -1,5 +1,5 @@
-
-
+--开源 
+--欢迎skid
 local libraryUrls = {
     "https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua",
     "https://raw.githubusercontent.com/dawid-scripts/Fluent/master/Addons/SaveManager.lua",
